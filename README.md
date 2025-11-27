@@ -1,95 +1,91 @@
-WeatherNow 🌤️
+# WeatherNow 🌤️
 
-WeatherNow est une application web de tableau de bord météo responsive.
+WeatherNow est une application web de tableau de bord météo responsive.  
 Elle permet de rechercher les conditions météorologiques actuelles de n'importe quelle ville dans le monde et conserve un historique des dernières recherches.
 
 Ce projet propose deux versions distinctes :
+1. Version Statique — HTML, CSS, JavaScript natif  
+2. Version React — Application moderne utilisant Vite, Components et Hooks
 
-Version Statique — HTML, CSS, JavaScript natif
+---
 
-Version React — Application moderne utilisant Vite, Components et Hooks
+## 🚀 Fonctionnalités
 
-🚀 Fonctionnalités
+- Recherche météo en temps réel (API OpenWeatherMap)
+- Température, description, humidité, vent, icône météo
+- Historique des 5 dernières recherches
+- Interface responsive (mobile → desktop)
 
-🔍 Recherche en temps réel via l’API OpenWeatherMap
+---
 
-🌡️ Affichage détaillé : température, description, humidité, vent, icône météo
+## 📂 Structure du Projet
 
-🕘 Historique intégré des 5 dernières recherches
+    WeatherNow/
+    ├── static-version/     # Version HTML/CSS/JS
+    └── react-version/      # Version React (Vite)
 
-📱 Interface responsive adaptée aux mobiles, tablettes et desktops
+---
 
-📂 Structure du Projet
-WeatherNow/
-├── static-version/    # Partie 1 : Version HTML/CSS/JS standard
-└── react-version/     # Partie 2 : Version React (Vite)
+## ⚙️ Installation et Configuration
 
-⚙️ Installation et Configuration
+Obtenez une clé API gratuite sur : https://openweathermap.org/api
 
-Pour utiliser ce projet, vous devez obtenir une clé API gratuite sur :
-➡️ https://openweathermap.org/api
+---
 
-🔧 1. Version Statique (HTML / JavaScript)
+## 🔧 1. Version Statique (HTML / JavaScript)
 
-Ouvrez le fichier suivant :
+1. Ouvrez le fichier :
+    
+        static-version/script.js
 
-static-version/script.js
+2. Remplacez la ligne :
 
+        const API_KEY = 'add_your_key_here';
 
-Trouvez la ligne :
+   par votre clé API.
 
-const API_KEY = 'add_your_key_here';
+3. Ouvrez simplement index.html dans votre navigateur.
 
+---
 
-Remplacez add_your_key_here par votre propre clé API.
+## ⚛️ 2. Version React (Vite)
 
-Ouvrez simplement le fichier index.html dans votre navigateur.
+1. Dans votre terminal :
 
-⚛️ 2. Version React (Vite)
+        cd react-version
 
-Ouvrez un terminal dans le dossier :
+2. Installez les dépendances :
 
-cd react-version
+        npm install
 
+3. Créez un fichier .env à la racine contenant :
 
-Installez les dépendances :
+        VITE_API_KEY=add_your_key_here
+        VITE_API_URL=https://api.openweathermap.org/data/2.5/weather
 
-npm install
+4. Lancez le serveur :
 
+        npm run dev
 
-Créez un fichier .env à la racine du projet react-version :
+---
 
-VITE_API_KEY=add_your_key_here
-VITE_API_URL=https://api.openweathermap.org/data/2.5/weather
+## 🛠 Technologies Utilisées
 
+Version Statique :  
+- HTML5  
+- CSS3  
+- JavaScript ES6+ (Fetch API)
 
-Lancez l'application en mode développement :
+Version React :  
+- React  
+- Vite  
+- Hooks (useState, useEffect)  
+- Fetch API
 
-npm run dev
+API : OpenWeatherMap
 
-🛠 Technologies Utilisées
-Version Statique
+---
 
-HTML5
+## 📜 Licence
 
-CSS3
-
-JavaScript (ES6+, Fetch API)
-
-Version React
-
-React
-
-Vite
-
-Hooks (useState, useEffect)
-
-Fetch API
-
-API
-
-OpenWeatherMap
-
-📜 Licence
-
-Projet libre d'utilisation pour l'apprentissage, l'expérimentation ou la modification.
+Ce projet est libre d’utilisation pour l’apprentissage, la modification et l’expérimentation.
