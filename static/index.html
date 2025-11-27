@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherNow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>WeatherNow</h1>
+        </header>
+
+        <nav>
+            <button id="btn-home" class="active">Accueil</button>
+            <button id="btn-history">Historique</button>
+        </nav>
+
+        <div id="view-home">
+            <div class="search">
+                <input type="text" id="city-input" placeholder="Ville...">
+                <button id="search-btn">Rechercher</button>
+            </div>
+            <p id="error-msg" style="color: red; display: none;">Ville inconnue</p>
+            
+            <div id="weather-card" style="display: none;">
+                <h2 id="w-city"></h2>
+                <h1 id="w-temp"></h1>
+                <p id="w-desc"></p>
+            </div>
+        </div>
+
+        <div id="view-history" style="display: none;">
+            <ul id="history-list"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
